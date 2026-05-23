@@ -1,0 +1,93 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    background: url("../imagenes/sandia.png") center/cover no-repeat;
+    position: relative;
+}
+
+.overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding-top: 80px;
+    text-align: center;
+}
+
+.logo {
+    width: 180px;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+.botones {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn-custom {
+    background: #ff0000;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 12px;
+    width: 200px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-custom:hover {
+    transform: scale(1.05);
+    background: #e96c00;
+}
+
+/* ===== RESPONSIVE CELULAR ===== */
+@media (max-width: 768px) {
+
+    .overlay {
+        padding-top: 50px;
+    }
+
+    .logo {
+        width: 130px;
+    }
+
+    .subtitulo {
+        font-size: 16px;
+        margin-bottom: 25px;
+    }
+
+    .btn-custom {
+        width: 90%;
+        font-size: 16px;
+    }
+
+    .botones {
+        width: 100%;
+        align-items: center;
+    }
+}
+.img-nosotros {
+    width: 90%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
